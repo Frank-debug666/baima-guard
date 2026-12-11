@@ -8,6 +8,8 @@
 
 ![白马卫士界面](docs/screenshot.png)
 
+先在浏览器里[对照三条合成短信的样例回放](https://bestsdz.xyz/projects/baima-guard/?utm_source=github)，再读[第 19 课的中文短信分类复盘](https://bestsdz.xyz/posts/spam-sms-project-retrospective/?utm_source=github)。课程讨论分词二分类项目的局限，白马卫士展示同一问题的字符级 RNN 与规则实现。
+
 ## 核心能力
 
 - 单条短信与批量短信检测

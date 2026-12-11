@@ -8,6 +8,8 @@ Baima Guard is an educational Chinese SMS risk detection platform. It combines a
 
 ![Baima Guard dashboard](docs/screenshot.png)
 
+[Explore three recorded predictions in the browser](https://bestsdz.xyz/projects/baima-guard/?utm_source=github) or [read the Chinese text-classification retrospective](https://bestsdz.xyz/posts/spam-sms-project-retrospective/?utm_source=github). The article covers a related word-based classifier. This project combines a character-level RNN with risk policies.
+
 ## Why This Project
 
 A standalone classifier can perform well on familiar test data but still miss novel scam language. For example, the base RNN assigned a very low risk score to a joke-style scam asking the recipient to fund the restoration of the Qin dynasty.
